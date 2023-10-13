@@ -4,4 +4,4 @@
 ### Instalación de NetBeans
 ## INSTALACIÓN DE LENGUAJE DE PYTHON
 ### Instalación de Python
-### Instalación de SublimeText
+### Instalación de Gitbash
